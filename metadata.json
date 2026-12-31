@@ -1,0 +1,6 @@
+{
+  "name": "Living Word Madurai — Events",
+  "description": "Upcoming gatherings, weekly worship services, Bible study, fasting prayers, gospel crusades, and special seasonal celebrations at Living Word Ministries, Madakulam Road, Madurai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
