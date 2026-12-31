@@ -16,6 +16,9 @@ import {
   WEEKLY_SERVICES,
 } from '../data/sanctuaryData';
 import type { Language } from '../types/events';
+import churchImg2 from '../assets/images/edited_church_2.jpg';
+import churchImg6 from '../assets/images/edited_church_6.jpg';
+import churchImg8 from '../assets/images/edited_church_8.jpg';
 
 interface WeeklyServicesSectionProps {
   language: Language;
@@ -24,9 +27,9 @@ interface WeeklyServicesSectionProps {
 }
 
 const SERVICE_IMAGES: Record<string, string> = {
-  'sunday-service': '/src/assets/images/edited_church_6.jpg',
-  'tuesday-bible-study': '/src/assets/images/edited_church_2.jpg',
-  'saturday-fasting-prayer': '/src/assets/images/edited_church_8.jpg',
+  'sunday-service': churchImg6,
+  'tuesday-bible-study': churchImg2,
+  'saturday-fasting-prayer': churchImg8,
 };
 
 function AnimatedCounter({

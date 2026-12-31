@@ -4,20 +4,25 @@ import type {
   ScriptureReflection,
   WeeklyService,
 } from '../types/events';
+import churchImg1 from '../assets/images/edited_church_1.jpg';
+import churchImg2 from '../assets/images/edited_church_2.jpg';
+import churchImg3 from '../assets/images/edited_church_3.jpg';
+import churchImg4 from '../assets/images/edited_church_4.jpg';
+import churchImg5 from '../assets/images/edited_church_5.jpg';
+import churchImg6 from '../assets/images/edited_church_6.jpg';
+import churchImg7 from '../assets/images/edited_church_7.jpg';
+import churchImg8 from '../assets/images/edited_church_8.jpg';
+import gospelCrusadeImg from '../assets/images/event_gospel_crusade_1798741309953.jpg';
 
 export const GOOGLE_MAPS_URL = 'https://maps.app.goo.gl/3DmdY1EzW7Ki85Hi7';
 
-export const HERO_IMAGE_URL =
-  '/src/assets/images/edited_church_1.jpg';
+export const HERO_IMAGE_URL = churchImg1;
 
-export const SECONDARY_HERO_IMAGE_URL =
-  '/src/assets/images/edited_church_3.jpg';
+export const SECONDARY_HERO_IMAGE_URL = churchImg3;
 
-export const HERITAGE_IMAGE_MAIN =
-  '/src/assets/images/edited_church_5.jpg';
+export const HERITAGE_IMAGE_MAIN = churchImg5;
 
-export const HERITAGE_IMAGE_ACCENT =
-  '/src/assets/images/edited_church_3.jpg';
+export const HERITAGE_IMAGE_ACCENT = churchImg3;
 
 export interface GalleryFrame {
   id: string;
@@ -31,7 +36,7 @@ export interface GalleryFrame {
 export const CAMPUS_GALLERY: GalleryFrame[] = [
   {
     id: 'front-facade',
-    src: '/src/assets/images/edited_church_1.jpg',
+    src: churchImg1,
     caption: {
       en: 'Living Word Church — front sanctuary entrance on Madakulam Road',
       ta: 'மடக்குளம் சாலை — ஜீவ வார்த்தை ஆலயத்தின் முகப்பு தோற்றம்',
@@ -42,7 +47,7 @@ export const CAMPUS_GALLERY: GalleryFrame[] = [
   },
   {
     id: 'tamil-name-wall',
-    src: '/src/assets/images/edited_church_5.jpg',
+    src: churchImg5,
     caption: {
       en: 'The iconic stone entrance sign welcoming families in Tamil',
       ta: 'குடும்பங்களை அன்புடன் வரவேற்கும் ஜீவ வார்த்தை ஆலய பெயர் பலகை',
@@ -53,7 +58,7 @@ export const CAMPUS_GALLERY: GalleryFrame[] = [
   },
   {
     id: 'night-veranda',
-    src: '/src/assets/images/edited_church_3.jpg',
+    src: churchImg3,
     caption: {
       en: 'Evening glow across the wide portico and illuminated veranda arcade',
       ta: 'மாலை வெளிச்சத்தில் பிரகாசிக்கும் ஆலய வளாகமும் நீண்ட நடைபாதையும்',
@@ -64,7 +69,7 @@ export const CAMPUS_GALLERY: GalleryFrame[] = [
   },
   {
     id: 'packed-praise',
-    src: '/src/assets/images/edited_church_6.jpg',
+    src: churchImg6,
     caption: {
       en: 'Hundreds gathered in one voice inside the 3,000-seat worship hall',
       ta: '3,000 பேர் அமரும் பிரதான ஆலயத்தில் ஒருமனதோடு துதிக்கும் சபை',
@@ -75,7 +80,7 @@ export const CAMPUS_GALLERY: GalleryFrame[] = [
   },
   {
     id: 'bilingual-service',
-    src: '/src/assets/images/edited_church_2.jpg',
+    src: churchImg2,
     caption: {
       en: 'Live bilingual worship service led by our music & media team',
       ta: 'இசை மற்றும் ஊடகக் குழுவுடன் நடைபெறும் இருமொழி ஆராதனை',
@@ -86,7 +91,7 @@ export const CAMPUS_GALLERY: GalleryFrame[] = [
   },
   {
     id: 'new-year-service',
-    src: '/src/assets/images/edited_church_4.jpg',
+    src: churchImg4,
     caption: {
       en: 'Annual New Year celebration with Rev. J. Harris preaching live',
       ta: 'பாஸ்டர் J. ஹாரிஸ் அவர்களின் புத்தாண்டு சிறப்பு ஆராதனைச் செய்தி',
@@ -97,7 +102,7 @@ export const CAMPUS_GALLERY: GalleryFrame[] = [
   },
   {
     id: 'faith-pulpit',
-    src: '/src/assets/images/edited_church_7.jpg',
+    src: churchImg7,
     caption: {
       en: 'Festive New Year stage framed by the golden Living Word pulpit emblem',
       ta: 'ஜீவ வார்த்தை பொன் சின்னத்துடன் அலங்கரிக்கப்பட்ட புத்தாண்டு மேடை',
@@ -108,7 +113,7 @@ export const CAMPUS_GALLERY: GalleryFrame[] = [
   },
   {
     id: 'united-prayer',
-    src: '/src/assets/images/edited_church_8.jpg',
+    src: churchImg8,
     caption: {
       en: 'Heads bowed together in deep intercession for Madurai & families',
       ta: 'மதுரை மற்றும் குடும்பங்களுக்காக ஒருமனப்பட்டு ஜெபிக்கும் கூட்டம்',
@@ -261,7 +266,7 @@ export const SANCTUARY_EVENTS: SanctuaryEvent[] = [
       en: 'Enter his gates with thanksgiving and his courts with praise; give thanks to him and praise his name.',
       ta: 'அவர் வாசல்களில் துதியோடும், அவர் பிராகாரங்களில் புகழ்ச்சியோடும் பிரவேசித்து, அவரைத் துதித்து, அவருடைய நாமத்தை ஸ்தோத்தரியுங்கள்.',
     },
-    imageUrl: '/src/assets/images/edited_church_6.jpg',
+    imageUrl: churchImg6,
     artworkVariant: 'photo',
     featured: true,
     liveStreamAvailable: true,
@@ -301,7 +306,7 @@ export const SANCTUARY_EVENTS: SanctuaryEvent[] = [
       en: 'Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit.',
       ta: 'ஆகையால், நீங்கள் புறப்பட்டுப் போய், சகல ஜாதிகளையும் சீஷராக்கி, பிதா குமாரன் பரிசுத்த ஆவியின் நாமத்திலே அவர்களுக்கு ஞானஸ்நானங் கொடுங்கள்.',
     },
-    imageUrl: '/src/assets/images/event_gospel_crusade_1798741309953.jpg',
+    imageUrl: gospelCrusadeImg,
     artworkVariant: 'photo',
     liveStreamAvailable: true,
     highlights: [
@@ -341,7 +346,7 @@ export const SANCTUARY_EVENTS: SanctuaryEvent[] = [
       en: 'Your word is a lamp for my feet, a light on my path.',
       ta: 'உம்முடைய வசனம் என் கால்களுக்குத் தீபமும், என் பாதைக்கு வெளிச்சமுமாயிருக்கிறது.',
     },
-    imageUrl: '/src/assets/images/edited_church_2.jpg',
+    imageUrl: churchImg2,
     artworkVariant: 'photo',
     highlights: [
       { en: 'Chapter-by-chapter teaching', ta: 'அதிகாரம் வாரியான தெளிவான விளக்கம்' },
@@ -380,7 +385,7 @@ export const SANCTUARY_EVENTS: SanctuaryEvent[] = [
       en: 'But those who hope in the Lord will renew their strength. They will soar on wings like eagles.',
       ta: 'கர்த்தருக்குக் காத்திருக்கிறவர்களோ புதுப்பெலன் அடைந்து, கழுகுகளைப்போலச் செட்டைகளை அடித்து எழும்புவார்கள்.',
     },
-    imageUrl: '/src/assets/images/edited_church_8.jpg',
+    imageUrl: churchImg8,
     artworkVariant: 'photo',
     highlights: [
       { en: 'Unrushed corporate intercession', ta: 'ஒருமனப்பட்ட அமைதியான சபை ஜெபம்' },
@@ -418,7 +423,7 @@ export const SANCTUARY_EVENTS: SanctuaryEvent[] = [
       en: 'Whoever regards one day as special does so to the Lord.',
       ta: 'நாளை விசேஷமாகக் கருதுகிறவன் கர்த்தருக்கென்று அதை விசேஷமாகக் கருதுகிறான்.',
     },
-    imageUrl: '/src/assets/images/edited_church_4.jpg',
+    imageUrl: churchImg4,
     artworkVariant: 'photo',
     liveStreamAvailable: true,
     highlights: [
